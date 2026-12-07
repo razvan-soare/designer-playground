@@ -42,5 +42,8 @@
     "prettier": "2.0.5",
     "tailwindcss": "1.4.6",
     "tailwindcss-transforms": "^2.1.0"
+  },
+  "overrides": {
+    "websocket-driver": "0.8.3"
   }
 }
